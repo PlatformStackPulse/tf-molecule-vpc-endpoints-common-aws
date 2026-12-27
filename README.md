@@ -78,7 +78,7 @@ See [TEMPLATE_GUIDE.md](TEMPLATE_GUIDE.md) for detailed instructions.
 
 ```hcl
 module "vpc_endpoints" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-vpc-endpoints-common-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-vpc-endpoints-common-aws.git?ref=v1.1.0"
 
   namespace = "eg"
   stage     = "prod"
@@ -101,7 +101,7 @@ module "vpc_endpoints" {
 
 ```hcl
 module "vpc_endpoints" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-vpc-endpoints-common-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-vpc-endpoints-common-aws.git?ref=v1.1.0"
 
   namespace = "eg"
   stage     = "prod"
